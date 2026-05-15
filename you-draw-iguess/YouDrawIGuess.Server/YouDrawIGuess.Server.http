@@ -1,0 +1,6 @@
+@YouDrawIGuess.Server_HostAddress = http://localhost:5208
+
+GET {{YouDrawIGuess.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
